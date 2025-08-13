@@ -1,0 +1,36 @@
+/* Sidebar.css */
+:root {
+  --sidebar-bg: #ffffff;
+  --sidebar-border: #e0eafc;
+  --text-color: #333333;
+  --link-hover-bg: #f0f4ff;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 250px; /* Adjust the width as needed */
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--sidebar-border);
+  padding-top: 20px;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-item a {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+.sidebar-item a:hover {
+  background-color: var(--link-hover-bg);
+}

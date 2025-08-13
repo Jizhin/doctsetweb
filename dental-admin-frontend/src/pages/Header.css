@@ -1,0 +1,98 @@
+/* Header.css */
+:root {
+  --header-bg: #ffffff;
+  --header-border: #e0eafc;
+  --text-color: #333333;
+  --highlight-color: #4a90e2;
+  --link-hover-color: #4a90e2;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: var(--header-bg);
+  border-bottom: 2px solid var(--header-border);
+  box-shadow: 0 4px 15px var(--shadow-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-link {
+  text-decoration: none;
+}
+
+.logo-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--text-color);
+  letter-spacing: -1px;
+}
+
+.logo-highlight {
+  color: var(--highlight-color);
+}
+
+.navigation-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 1.1rem;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: var(--link-hover-color);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--link-hover-color);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .navigation-links ul {
+    gap: 20px;
+  }
+  
+  .logo-text {
+    font-size: 1.8rem;
+  }
+}
